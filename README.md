@@ -13,7 +13,7 @@ new name only.
 
 ## Install
 
-Node.js 20 or later is required.
+Node.js 22.24.0 or later is required.
 
 ```bash
 npm install --global gh-media-attach
